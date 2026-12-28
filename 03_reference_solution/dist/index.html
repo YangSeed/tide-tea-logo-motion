@@ -1,0 +1,79 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>潮汐茶饮 · Motion proof</title><style>*{box-sizing:border-box}body{margin:auto;padding:0 4vw;background:#f6f4e9;color:#093d3a;font:15px Arial,sans-serif;max-width:1510px}header,.row,.transport,form,.foot{display:flex;align-items:center;justify-content:space-between;gap:10px}header{height:82px;border-bottom:1px solid #bbcabd}b{font-size:20px;letter-spacing:2px}i{background:#093d3a;color:#76dfc2;border-radius:50%;padding:2px 7px;font-size:25px;vertical-align:middle}span,.label,.eyebrow,.foot,small,output{font:12px monospace;letter-spacing:1px}main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:3vw;padding:26px 0}section,aside{min-width:0}.stage{background:#093d3a;border-radius:22px;color:#fff4d9;position:relative;height:clamp(460px,68vh,720px);display:grid;place-items:center;overflow:hidden}.stage svg{width:100%;height:88%;position:absolute}.label,small,.foot{position:absolute;color:#a4e7d6;top:23px;left:25px}small{left:auto;right:24px}.foot{top:auto;bottom:22px;right:25px}em{font-size:23px}.transport{margin-top:18px}button,input,select{font:inherit;color:inherit;border:1px solid #bac6bc;background:transparent;border-radius:10px;padding:9px 13px;min-width:0;accent-color:#147167}button,select,input[type=range]{cursor:pointer}button:hover{background:#d6eadc}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #d34f23;outline-offset:2px}#play,form button,button[aria-pressed=true]{background:#093d3a;color:#fff4d9}#seek,#query{flex:1;width:0;padding:6px}#query{padding:10px}h1{font: bold 30px serif;margin:6px 0 14px}.eyebrow{color:#147167}#list{margin:13px 0;min-height:142px}#list button{display:flex;width:100%;align-items:center;justify-content:space-between;margin-bottom:6px;position:relative;overflow:hidden;padding-bottom:12px}#list button:after{content:'';position:absolute;bottom:0;height:4px;background:#ff895a;left:var(--start);width:var(--len)}#detail{padding:14px;background:#e4e9dc;border-radius:14px;margin-bottom:10px}#detail svg{width:100%;margin:7px 0;overflow:visible}#duration{width:92px;margin-left:5px}#restore{border:none;text-decoration:underline}#note{font-size:13px;color:#933413}output{letter-spacing:0}#pct{color:#116960}
+@media(max-width:860px){main{grid-template-columns:1fr;gap:28px}.stage{height:clamp(290px,70vw,460px)}header span,em{display:none}.label,small,.foot{font-size:10px}.transport{gap:5px}.transport button{padding:8px}header{height:68px}main{padding-top:16px}aside{padding-bottom:24px}}
+</style>
+<header><b><i>≈</i> 潮汐茶饮</b><span>MOTION STUDIO　 /　 01</span><button id="export">导出参数 ↓</button></header>
+<main><section><div class="stage"><div class="label">✳　BRAND IN MOTION</div><small id="status" role="status"></small><svg id="art" viewBox="0 0 680 410" role="img" aria-label="日出海面与茶盏，TIDE TEA 潮汐茶饮">
+<defs><clipPath id="bowl"><path d="M244 162Q250 243 340 246Q430 243 436 162Z"/></clipPath></defs>
+<g id="sun" fill="#ff895a"><circle cx="340" cy="133" r="43"/><path d="M340 74V58M298 89L287 76M382 89L393 76M282 122L265 118M398 122L415 118" stroke="#ff895a" stroke-width="6" stroke-linecap="round"/></g>
+<g clip-path="url(#bowl)"><path fill="#093d3a" d="M230 150H460V250H230Z"/><g id="sea"><path fill="#76dfc2" d="M160 180Q205 144 250 180T340 180T430 180T520 180V260H160Z"/><path fill="#168679" d="M160 207Q205 237 250 207T340 207T430 207T520 207V260H160Z"/></g></g>
+<path id="line" pathLength="1" stroke-dasharray="1" d="M243 159H437C432 273 248 273 243 159M310 258H370" stroke="#fff4d9" stroke-linecap="round" stroke-linejoin="round" stroke-width="8" fill="none"/>
+<g id="type" stroke="#fff4d9" stroke-width="8" fill="none" transform="translate(156 291)"><path d="M0 0H40M20 0V44"/><path d="M58 -4V44"/><path d="M83 0H97A20 20 0 0 1 97 40H83Z"/><path d="M174 0H138V40H174M138 20H168"/><path d="M210 0H250M230 0V44"/><path d="M303 0H268V40H303M268 20H298"/><path d="M320 43L340 0H344L364 43M327 29H357"/></g><text x="340" y="377" text-anchor="middle" font-size="18" fill="#fff4d9">潮　汐　茶　饮</text></svg>
+<div class="foot">TEA BY THE SEA <em>+</em> 潮起，一盏新茶。</div></div>
+<div class="transport"><button id="play">播放</button><button id="reset" aria-label="回到起点">↺</button><input type="range" min="0" step="1" id="seek" aria-label="时间毫秒"><output id="clock"></output></div></section>
+<aside><div class="eyebrow">01　/　MOTION SCORE</div><h1>潮汐时间谱</h1><div class="row"><input type="search" id="query" placeholder="查找动效…" aria-label="检索"><select id="filter" aria-label="分类"><option>全部</option><option>图形</option><option>字标</option></select></div><div id="list"></div><div id="detail"><div class="row"><strong id="name"></strong><output id="pct"></output></div><svg viewBox="0 0 280 52" aria-label="缓动曲线"><path d="M0 48H280M0 4H280M140 0V52" stroke="#c1cabd" stroke-dasharray="3 4"/><path id="curve" fill="none" stroke="#147167" stroke-width="2"/><circle id="point" r="4" fill="#d34f23"/></svg>
+<form novalidate><label>时长 ms <input id="duration" type="number" min="200" max="2000" step="50" required></label><button>应用</button></form></div><div class="row"><label><input id="reduce" type="checkbox"> 静态模式</label><button id="restore">恢复默认</button></div><div id="note" role="status"></div></aside></main>
+<script>const Score={
+ defaults:[
+ {"id":"line","name":"茶盏描边","kind":"图形","start":0,"ms":1000,"ease":"out"},
+ {"id":"sea","name":"潮涌日升","kind":"图形","start":400,"ms":1200,"ease":"smooth"},
+ {"id":"type","name":"波浪字标","kind":"字标","start":1100,"ms":900,"ease":"smooth"}
+],
+ valid:n=>Number.isInteger(n)&&n>=200&&n<=2000&&n%50===0,
+ total:a=>Math.max(...a.map(r=>r.start+r.ms)),
+ ease:(k,x)=>k==='out'?1-(1-x)**3:x*x*(3-2*x),
+ phase:(r,t)=>Math.min(1,Math.max(0,(t-r.start)/r.ms)),
+ select:(a,q,k)=>a.filter(r=>(k==='全部'||r.kind===k)&&r.name.includes(q.trim())).sort((a,b)=>a.start-b.start),
+ wave:(p,i)=>-18*Math.sin(Math.PI*p)*Math.sin(Math.PI*2*p-i*Math.PI/3)
+};
+if(typeof module!=='undefined')module.exports=Score;
+</script><script>'use strict';
+const $=id=>document.getElementById(id), S=Score, media=matchMedia('(prefers-reduced-motion: reduce)');
+let rows=structuredClone(S.defaults),active,frame=0,epoch=0,t=0;
+try{
+ const data=JSON.parse(localStorage.getItem('tide.score.v1'));
+ if(data){for(const r of rows)if(S.valid(data[r.id]))r.ms=data[r.id];$('reduce').checked=data.static===true}
+}catch{}
+function params(){return {...Object.fromEntries(rows.map(r=>[r.id,r.ms])),static:$('reduce').checked}}
+function save(){try{localStorage.setItem('tide.score.v1',JSON.stringify(params()))}catch{$('note').textContent='仅本次生效：未开放本地存储'}}
+const end=()=>S.total(rows),still=()=>media.matches||$('reduce').checked;
+function paint(time){
+ t=still()?end():Math.min(end(),Math.max(0,Math.round(time)));
+ const [l,w,p]=rows.map(r=>S.ease(r.ease,S.phase(r,t)));
+ $('line').style.strokeDashoffset=1-l;
+ $('sea').setAttribute('transform',`translate(${60*(w-1)} ${95*(1-w)})`);
+ $('sun').setAttribute('transform',`translate(0 ${45*(1-w)})`);$('sun').style.opacity=w;
+ $('type').style.opacity=p;
+ Array.from($('type').children).forEach((el,i)=>el.setAttribute('transform',`translate(0 ${S.wave(p,i)})`));
+ $('seek').max=end();$('seek').value=t;$('clock').value=`${t} / ${end()} ms`;
+ $('play').textContent=frame?'暂停':t===end()?'重播':'播放';
+ $('status').textContent=still()?'静态':frame?'播放中':t===end()?'已完成':t?'已暂停':'就绪';
+ for(const id of ['play','seek','reset'])$(id).disabled=still();
+ if(active){const x=S.phase(active,t), y=S.ease(active.ease,x);
+ $('point').setAttribute('cx',280*x);$('point').setAttribute('cy',48-44*y);$('pct').value=(100*y).toFixed(1)+'%'}
+}
+function stop(){cancelAnimationFrame(frame);frame=0}
+function tick(now){if(now-epoch>=end())stop();else frame=requestAnimationFrame(tick);paint(now-epoch)}
+$('play').onclick=()=>{if(frame)stop();else{if(t===end())t=0;epoch=performance.now()-t;frame=requestAnimationFrame(tick)}paint(t)};
+$('seek').oninput=()=>{stop();paint(+$('seek').value)};
+$('reset').onclick=()=>{stop();paint(0)};
+function render(id=active?.id){
+ const a=S.select(rows,$('query').value,$('filter').value);
+ active=a.find(r=>r.id===id)||a[0];$('detail').hidden=!active;
+ $('list').textContent=a.length?'':'0 / 3　无匹配轨道，请清空检索或切换分类';
+ for(const r of a){const b=document.createElement('button');b.textContent=r.name;
+ const s=document.createElement('span');s.textContent=`${r.start}–${r.start+r.ms} ms`;b.append(s);
+ b.style.setProperty('--start',100*r.start/end()+'%');b.style.setProperty('--len',100*r.ms/end()+'%');
+ b.setAttribute('aria-pressed',r===active);b.onclick=()=>{render(r.id);$('list').querySelector('[aria-pressed=true]').focus()};$('list').append(b)}
+ if(active){$('duration').value=active.ms;$('name').textContent=`${active.name} · ${active.ease}  (${a.length}/3)`;
+ $('curve').setAttribute('d',Array.from({length:101},(_,i)=>`${i?'L':'M'}${2.8*i} ${48-44*S.ease(active.ease,i/100)}`).join(' '))}
+ $('note').textContent='';paint(t)
+}
+$('filter').onchange=$('query').oninput=()=>render();
+document.querySelector('form').onsubmit=e=>{e.preventDefault();const n=$('duration').valueAsNumber;
+ if(!S.valid(n)){$('note').textContent='请输入 200–2000 ms，步长 50 ms';return}
+ stop();active.ms=n;render();$('note').textContent='已应用';save()};
+$('restore').onclick=()=>{stop();rows=structuredClone(S.defaults);$('query').value='';$('filter').selectedIndex=0;$('reduce').checked=false;t=end();render('line');save()};
+$('reduce').onchange=()=>{stop();paint(end());save()};media.onchange=()=>{stop();paint(end())};
+$('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({tracks:rows,total:end(),static:still()},null,2)],{type:'application/json'}));a.download='tide-score.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)};
+t=end();render();
+</script></html>

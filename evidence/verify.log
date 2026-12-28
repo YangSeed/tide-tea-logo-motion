@@ -1,0 +1,58 @@
+PASS ../01_request/原始需求.md
+PASS ../02_inputs/docs/rules.md
+PASS ../02_inputs/data/score.json
+PASS ../04_rubric.md
+PASS ../README.md
+PASS ../LICENSE
+PASS ../CONSTRAINT.md
+PASS ../DEDUP.md
+PASS index.html
+PASS styles.css
+PASS src/store.js
+PASS src/app.js
+PASS dist/index.html
+PASS README.md
+PASS Visual Coding
+PASS SVG 与动画
+PASS 专家
+PASS 第一轮
+PASS 第二轮
+PASS 第三轮
+PASS 01-main SVG
+PASS ../02_inputs/01-main
+PASS screenshots/01-main
+PASS 02-detail SVG
+PASS ../02_inputs/02-detail
+PASS screenshots/02-detail
+PASS 03-state SVG
+PASS ../02_inputs/03-state
+PASS screenshots/03-state
+PASS bundle
+PASS offline
+PASS stroke
+PASS timing
+PASS sample 500
+PASS sample 700
+PASS sample 1000
+PASS sample 1300
+PASS sample 1550
+PASS sample 0
+PASS sample 2100
+PASS glyph
+PASS filter
+PASS stable
+PASS bounds
+PASS rubric V
+PASS rubric F
+PASS rubric Q
+PASS 02_inputs/01-main.png
+PASS 02_inputs/01-main.svg
+PASS 02_inputs/02-detail.png
+PASS 02_inputs/02-detail.svg
+PASS 02_inputs/03-state.png
+PASS 02_inputs/03-state.svg
+PASS 02_inputs/data/score.json
+PASS 02_inputs/docs/rules.md
+PASS license
+PASS scope
+RESULT: PASS ac=5

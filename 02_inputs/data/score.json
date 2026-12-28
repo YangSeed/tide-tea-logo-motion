@@ -1,0 +1,5 @@
+[
+ {"id":"line","name":"茶盏描边","kind":"图形","start":0,"ms":1000,"ease":"out"},
+ {"id":"sea","name":"潮涌日升","kind":"图形","start":400,"ms":1200,"ease":"smooth"},
+ {"id":"type","name":"波浪字标","kind":"字标","start":1100,"ms":900,"ease":"smooth"}
+]
